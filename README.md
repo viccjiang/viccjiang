@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="插畫：Jiang 在窗邊的工作桌前寫程式，身旁有幾隻貓和一面掛滿皮革工具的洞洞板"/>
+<img src="assets/hero.gif" width="70%" alt="插畫：Jiang 在窗邊的工作桌前寫程式，身旁有幾隻貓和一面掛滿皮革工具的洞洞板"/>
 
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Frontend-42B883?style=flat-square)](#get-in-touch)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jiang-35495E?style=flat-square)](https://www.linkedin.com/in/wen-qing-jiang-351a04131)
