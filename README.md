@@ -43,7 +43,7 @@
 
 | Project | Highlights | Tech |
 |:--|:--|:--|
-| **Pulse Workspace**<br>即時聊天室<br>[Source](https://github.com/viccjiang/websocket_chat_room) | 用 Nitro 內建的 WebSocket 做即時訊息、在線人數與連線狀態，連線邏輯集中在一個 composable | Nuxt 4 · WebSocket · TypeScript · SCSS |
+| **Pulse Workspace**<br>即時聊天室<br>[Demo](https://chat.viccjiang.com) · [Source](https://github.com/viccjiang/websocket_chat_room) | 用 Nitro 內建的 WebSocket 做即時訊息、在線人數與連線狀態，連線邏輯集中在一個 composable | Nuxt 4 · WebSocket · TypeScript · SCSS |
 | **Bloom & Co.**<br>AI Agent 協作開發流程<br>[Source](https://github.com/viccjiang/AI_advanced_SubAgent) | 在既有電商專案導入 Issue 驅動的 AI 開發流程：4 個 SubAgent 分工，`/loop` 自動處理 Issue，CI 守住驗收測試<br>**AI 協作**：程式碼由 Claude Code 協助實作，流程與分工由我規劃，PR 由我審核後合併 | Claude Code · SubAgent · GitHub Actions · Vitest |
 | **Luxt Hotel**<br>飯店訂房網站<br>[Demo](https://freyja-frontend-zeta.vercel.app) · [Source](https://github.com/viccjiang/freyja-frontend) | 前台訂房流程與後台房型管理；route middleware 控管登入狀態，Pinia 持久化，vee-validate + yup 處理表單驗證 | Nuxt 4 · TypeScript · Pinia · Tailwind CSS |
 | **MetaWall**<br>社群動態牆<br>[Demo](https://meta-wall-frontend.vercel.app) · [Frontend](https://github.com/viccjiang/meta-wall-frontend) · [Backend](https://github.com/viccjiang/meta_wall) | 前後端分離的社群平台：發文、搜尋、按讚、留言與追蹤，Nuxt 4 串接 Express 的 RESTful API | Nuxt 4 · TypeScript · Pinia · Express |
