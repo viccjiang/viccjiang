@@ -5,6 +5,7 @@
 [![Open to Work](https://img.shields.io/badge/Open_to_Work-Frontend-42B883?style=flat-square)](#-get-in-touch)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jiang-42B883?style=flat-square)](https://www.linkedin.com/in/wen-qing-jiang-351a04131)
 [![Website](https://img.shields.io/badge/Website-viccjiang.com-42B883?style=flat-square)](https://viccjiang.com/)
+[![3D Portfolio](https://img.shields.io/badge/3D_Portfolio-island.viccjiang.com-42B883?style=flat-square)](https://island.viccjiang.com/)
 
 </div>
 
@@ -43,6 +44,7 @@
 
 | Project | Highlights | Tech |
 |:--|:--|:--|
+| **Jiang 的小島**<br>3D 作品集<br>[Demo](https://island.viccjiang.com/) | 十座用橋連起來的六角島，放著我的作品、部落格和皮革品牌；點島看介紹，也能讓角色在島上散步，切換清晨、白天、傍晚、夜晚 | Three.js · JavaScript |
 | **Pulse Workspace**<br>即時聊天室<br>[Demo](https://chat.viccjiang.com) · [Source](https://github.com/viccjiang/websocket_chat_room) | 用 Nitro 內建的 WebSocket 做即時訊息、在線人數與連線狀態，連線邏輯集中在一個 composable | Nuxt 4 · WebSocket · TypeScript · SCSS |
 | **Bloom & Co.**<br>AI Agent 協作開發流程<br>[Source](https://github.com/viccjiang/AI_advanced_SubAgent) | 在既有電商專案導入 Issue 驅動的 AI 開發流程：4 個 SubAgent 分工，`/loop` 自動處理 Issue，CI 守住驗收測試<br>**AI 協作**：程式碼由 Claude Code 協助實作，流程與分工由我規劃，PR 由我審核後合併 | Claude Code · SubAgent · GitHub Actions · Vitest |
 | **Daily Transit Card**<br>人類圖流日卡<br>[Today's Card](https://github.com/viccjiang/daily-transit-card/blob/main/cards/latest.svg) · [Source](https://github.com/viccjiang/daily-transit-card) | GitHub Actions 每天早上自動計算 13 個天體的位置，畫成 SVG 卡片並更新 README；不呼叫外部 API，計算結果用 NASA JPL 的資料寫測試比對 | TypeScript · Node.js · SVG · GitHub Actions |
@@ -64,10 +66,10 @@ Bloom & Co. 同系列的 AI 協作練習：[Skill](https://github.com/viccjiang/
 
 **Recent Posts**
 
+- [程式合併之後，CI/CD 到底做了哪些事？](https://viccjiang.com/blog/ci-cd-what-it-does/)
 - [前端工程師學 AWS：雲端架構部署直播班心得](https://viccjiang.com/blog/aws-cloud-deploy-class/)
 - [大家都在測，準備好的功能怎麼先上線？](https://viccjiang.com/blog/git-cherry-pick-release-strategy/)
 - [從換網域開始，重新整理我的部落格](https://viccjiang.com/blog/blog-domain-migration/)
-- [AI 時代，工程師的下一步：把自己的價值說清楚](https://viccjiang.com/blog/ai-era-engineer-value/)
 
 [More on the blog →](https://viccjiang.com/blog)
 
