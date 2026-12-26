@@ -78,7 +78,6 @@ Bloom & Co. 同系列的 AI 協作練習：[Skill](https://github.com/viccjiang/
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jiang-42B883?style=flat-square)](https://www.linkedin.com/in/wen-qing-jiang-351a04131)&nbsp;
-[![Contact](https://img.shields.io/badge/Contact-viccjiang.com%2Fcontact-42B883?style=flat-square)](https://viccjiang.com/contact)&nbsp;
-[![Medium](https://img.shields.io/badge/Medium-jiangsdesign-42B883?style=flat-square)](https://jiangsdesign.medium.com/)
+[![Contact](https://img.shields.io/badge/Contact-viccjiang.com%2Fcontact-42B883?style=flat-square)](https://viccjiang.com/contact)
 
 </div>
